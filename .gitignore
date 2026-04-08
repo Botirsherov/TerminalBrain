@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+pip-log.txt
+setup.cfg
+
+# Operating System
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# TerminalBrain Specific
+# (If you decide to save logs later, ignore them here)
+*.log
